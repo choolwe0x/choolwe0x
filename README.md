@@ -47,12 +47,6 @@ BSc Information Security & Computer Forensics · MSc Cybersecurity (candidate)
 
 ---
 
-## Audit & Engagement History
-
-I've led or contributed to security assessments across a cross-section of Zambian institutions — MTN GSM, MTN MoMo, Zamtel, ZNBS, Lupiya, ECZ, First Alliance Bank, and others — covering ITGCs, ISO 27001, NIST CSF, ISO 22301, and ISO 42001. Most of this work doesn't end up on GitHub. That's the nature of the job.
-
----
-
 ## On the African Market
 
 Most of the tooling, frameworks, and threat intelligence in this industry was built for environments that look nothing like where I operate. Compliance checklists designed for Fortune 500 infrastructure get applied to institutions running decade-old on-premise systems with understaffed IT functions. The gap between what the standard says and what's actually deployable here is significant.
